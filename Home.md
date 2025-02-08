@@ -1,19 +1,20 @@
 Welcome to the JinSang wiki!
 
+# Github 사용법
 
-=== 용어 설명 ===  
-local: 내 pc상에 있는 branch들의 상태
-remote: github 서버상에 있는 branch 들의 상태
+## 용어 설명
+local: 내 pc상에 있는 branch들의 상태  
+remote: github 서버상에 있는 branch 들의 상태  
 
-checkout: 현재 local 브랜치를 변경
-fetch: remote branch의 상태를 확인 (branch 상태가 변경되는 것은 아님)
-push: local branch A를 remote branch A에 업로드
-pr: remote branch A를 remote branch B에 반영, 보통은 devel 브랜치를 main 브랜치에 반영함
-pull: remote branch B를 local branch B에 다운로드
+checkout: 현재 local 브랜치를 변경  
+fetch: remote branch의 상태를 확인 (branch 상태가 변경되는 것은 아님)  
+push: local branch A를 remote branch A에 업로드  
+pr: remote branch A를 remote branch B에 반영, 보통은 devel 브랜치를 main 브랜치에 반영함  
+pull: remote branch B를 local branch B에 다운로드  
 
 
 
-========== github workflow =============
+## github workflow
 1. 내가 만든 pr이 반영된 후 해야할 일
 
 1) local main branch로 checkout
