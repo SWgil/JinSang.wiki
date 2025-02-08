@@ -1,7 +1,7 @@
 Welcome to the JinSang wiki!
 
 
-=== 용어 설명 ===
+=== 용어 설명 ===  
 local: 내 pc상에 있는 branch들의 상태
 remote: github 서버상에 있는 branch 들의 상태
 
