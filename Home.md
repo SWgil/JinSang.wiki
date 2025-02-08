@@ -18,23 +18,23 @@ pull: remote branch B를 local branch B에 다운로드
 ### 1. 내가 만든 pr이 반영된 후 해야할 일
 
 1) local main branch로 checkout
-git checkout main
+- `git checkout main`
 
 2) remote main을 pull
-git pull origin main
+- `git pull origin main`
 
 3) 새로운 devel branch를 생성과 동시에 checkout
-git checkout -b new_feature
+- `git checkout -b new_feature`
 
 4) (optional) 이전에 pr 했던 branch 제거
-git branch -D jinsu
+- `git branch -D jinsu`
 
 -> new_feature 브랜치에서 작업 시작~
 
 ### 2. 새로운 pr 생성을 위해 해야할 일
 
 1) new_feature 브랜치를 업로드
-git push origin new_feature
+- `git push origin new_feature`
 
-2) github 에서 pr 생성
+2) github 에서 pr 생성  
 github Destop을 쓰거나 직접 github 접속해서 진행
