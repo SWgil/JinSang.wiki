@@ -15,7 +15,7 @@ pull: remote branch B를 local branch B에 다운로드
 
 
 ## github workflow
-1. 내가 만든 pr이 반영된 후 해야할 일
+### 1. 내가 만든 pr이 반영된 후 해야할 일
 
 1) local main branch로 checkout
 git checkout main
@@ -29,9 +29,9 @@ git checkout -b new_feature
 4) (optional) 이전에 pr 했던 branch 제거
 git branch -D jinsu
 
--> new_feature 브랜치에서 작업
+-> new_feature 브랜치에서 작업 시작~
 
-2. 새로운 pr 생성을 위해 해야할 일
+### 2. 새로운 pr 생성을 위해 해야할 일
 
 1) new_feature 브랜치를 업로드
 git push origin new_feature
