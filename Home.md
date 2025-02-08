@@ -22,6 +22,7 @@ pull: remote branch B를 local branch B에 다운로드
 
 2) remote main을 pull
 - `git pull origin main`
+- `git pull`
 
 3) 새로운 devel branch를 생성과 동시에 checkout
 - `git checkout -b new_feature`
