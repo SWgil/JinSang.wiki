@@ -43,4 +43,6 @@ git push origin new_feature
 ```
 
 2) github 에서 pr 생성  
-github Destop을 쓰거나 직접 github 접속해서 진행
+직접 github 접속해서 진행
+- 아래 스크린샷에서 `Compare & pull request` 클릭
+![image](https://github.com/user-attachments/assets/c1abb1d1-3bbb-4d21-9159-991e5811772c)
