@@ -55,7 +55,7 @@ git status 결과를 잘 읽어보면 `Assets/CodeScript/EffectManager.cs`가 �
 - commit을 남기기위해서 stage 상태로 변경하려면  
   - 방법 1. `git add Assets/CodeScript/EffectManager.cs`로 파일 하나를 stage
   - 방법 2. `git add -u` 기존에 추적하던 모든 파일을 stage
-  - 방법 3. `git add -a` 새로운 파일을 포함해서 모든 파일을 stage
+  - 방법 3. `git add -A` 새로운 파일을 포함해서 모든 파일을 stage
 
 3) `git commit`을 사용해서 stage된 파일들을 commit에 저장
 ```
